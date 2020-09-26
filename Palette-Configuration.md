@@ -1,0 +1,1 @@
+TODO: Information about all palette config options
