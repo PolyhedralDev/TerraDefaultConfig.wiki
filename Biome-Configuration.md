@@ -65,9 +65,9 @@ flora:
     # The weight of that object in the biome's Flora pool.
     weight: 15
     y:
-      # The minimum Y-level this FLora is able to spawn on in this biome.
+      # The minimum Y-level this Flora is able to spawn on in this biome.
       min: 62
-      # The maximum Y-level this FLora is able to spawn on in this biome.
+      # The maximum Y-level this Flora is able to spawn on in this biome.
       max: 255
   GRASS:
     weight: 85
@@ -75,4 +75,27 @@ flora:
       min: 62
       max: 255
 ```
-For Flora IDs, you may either use the IDs of included flora, or the ID of a configured Custom Flora object. 
+For Flora IDs, you may either use the IDs of included flora, or the ID of a configured Custom Flora object.  
+**This option can be abstracted.**  
+**This option is optional.**   
+
+### `tree-density`
+The number of trees to attempt to generate per chunk. At high values, the actual number of trees generated will be significantly less, due to spawn requirements not being met at high densities.
+**This option can be abstracted.**  
+**This option is optional.** (Defaults to 0)   
+
+### `tree-chance`
+The percent chance that a chunk will attempt to generate trees. This option is useful for making trees very sparse, by having a `tree-density` of 1, and a `tree-chance` of 50, only 50% of chunks will generate one tree.
+**This option can be abstracted.**  
+**This option is optional.** (Defaults to 0)   
+
+### `trees`
+Weighted pool of trees to generate in this biome. Valid tree IDs can be found [here](../wiki/Terra-Tree-Types).
+```yaml
+trees:
+  BIRCH: 5
+  OAK: 95
+```
+The above configuration would generate OAK trees 95% of the time, and BIRCH the other 5%.  
+**This option can be abstracted.**  
+**This option is optional.**   
