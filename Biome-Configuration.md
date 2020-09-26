@@ -6,19 +6,28 @@ Biome configs are found in the Terra/biomes directory. They are what brings toge
 
 ### `extends`
 This option is optional. If it is included, it must hold the ID of an abstract biome to extend. If an abstractable option is missing from the current biome, the option from the super biome will be used.  
-**This option can NOT be abstracted.**
+**This option can NOT be abstracted.**  
+**This option is optional.**  
 
 ### `id`
 The ID of the biome. For example, `DEFAULT_CONFIG:PLAINS`. A namespace is not *required*, but is recommended to prevent config conflicts when mixing configs.  
 **This option can NOT be abstracted.**  
+**This option is REQUIRED.**   
 
 ### `name`
 The "friendly name" of the biome. This option is likely to be removed.  
 **This option can NOT be abstracted.**  
+**This option is REQUIRED.**   
 
 ### `noise-equation`
-The noise equation is arguably the most important part of the biome's config. It determines the appearance of the base terrain of the biome. It can be manipulated to crate anything you can possibly think of, floating islands, an underground Nether-like world, or simpler things like mountains or plains. More information, as well as a tutorial, can be found [here](../My-First-Noise-Equation).  
-**This option can be abstracted.**
+The noise equation is arguably the most important part of the biome's config. It determines the appearance of the base terrain of the biome. It can be manipulated to crate anything you can possibly think of, floating islands, an underground Nether-like world, or simpler things like mountains or plains. More information, as well as a tutorial, can be found [here](../wiki/My-First-Noise-Equation).  
+**This option can be abstracted.**  
+**This option is REQUIRED.**   
+
+### `vanilla`
+The ID of the Vanilla biome to assign to this Terra biome. A list of valid IDs can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html).   
+**This option can NOT be abstracted.**  
+**This option is REQUIRED.**  
 
 ### `palette`
 A list of BlockPalettes to be used in the biome. List entries are parsed as `PALETTE_ID: MAX_Y_LEVEL`. This means that one palette *must* have a Y-Level of 255, then any others can be used to change the palette at different levels.  
@@ -33,5 +42,37 @@ palette:
   - RIVER_SHORE: 62
   - GRASSY: 255
 ```
-This palette config has a palette called BEDROCK at Y=0, then BEDROCK_MOST at Y=1, BEDROCK_HALF at Y=2, and BEDROCK_LITTLE at Y=3. Then, from Y=4 to Y=61, the palette RIVER_BOTTOM is used, at Y=62, RIVER_SHORE is used, then at Y=63 and above, GRASSY is used.
-**This option can be abstracted.**
+This palette config has a palette called BEDROCK at Y=0, then BEDROCK_MOST at Y=1, BEDROCK_HALF at Y=2, and BEDROCK_LITTLE at Y=3. Then, from Y=4 to Y=61, the palette RIVER_BOTTOM is used, at Y=62, RIVER_SHORE is used, then at Y=63 and above, GRASSY is used.  
+**This option can be abstracted.**   
+**This option is REQUIRED.**   
+
+### `flora-chance`
+The percent chance that any valid flora spawn in the biome will generate flora.  
+**This option can be abstracted.**  
+**This option is optional.** (Defaults to 0)   
+
+### `flora-attempts`
+The number of attempts to make generating Flora at an X/Z coordinate. This value is usually not required and defaults to 1, but if you have many Flora objects with different Y-level requirements, or different spawn material requirements, it may be necessary to raise this value to get a proper density of Flora.   
+**This option can be abstracted.**  
+**This option is optional.** (Defaults to 1)   
+
+### `flora`
+The Flora to generate in this biome. Flora objects are selected from a [weighted pool](../wiki/Weighted-Pools).
+```yaml
+flora:
+  # The ID of the Flora object to generate.
+  TALL_GRASS:
+    # The weight of that object in the biome's Flora pool.
+    weight: 15
+    y:
+      # The minimum Y-level this FLora is able to spawn on in this biome.
+      min: 62
+      # The maximum Y-level this FLora is able to spawn on in this biome.
+      max: 255
+  GRASS:
+    weight: 85
+    y:
+      min: 62
+      max: 255
+```
+For Flora IDs, you may either use the IDs of included flora, or the ID of a configured Custom Flora object. 
