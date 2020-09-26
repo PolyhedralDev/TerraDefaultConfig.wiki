@@ -20,7 +20,7 @@ The "friendly name" of the biome. This option is likely to be removed.
 **This option is REQUIRED.**   
 
 ### `noise-equation`
-The noise equation is arguably the most important part of the biome's config. It determines the appearance of the base terrain of the biome. It can be manipulated to crate anything you can possibly think of, floating islands, an underground Nether-like world, or simpler things like mountains or plains. More information, as well as a tutorial, can be found [here](../wiki/My-First-Noise-Equation).  
+The noise equation is arguably the most important part of the biome's config. It determines the appearance of the base terrain of the biome. It can be manipulated to crate anything you can possibly think of, floating islands, an underground Nether-like world, or simpler things like mountains or plains. More information, as well as a tutorial, can be found [here](../My-First-Noise-Equation).  
 **This option can be abstracted.**  
 **This option is REQUIRED.**   
 
@@ -57,7 +57,7 @@ The number of attempts to make generating Flora at an X/Z coordinate. This value
 **This option is optional.** (Defaults to 1)   
 
 ### `flora`
-The Flora to generate in this biome. Flora objects are selected from a [weighted pool](../wiki/Weighted-Pools).
+The Flora to generate in this biome. Flora objects are selected from a [weighted pool](../Weighted-Pools).
 ```yaml
 flora:
   # The ID of the Flora object to generate.
@@ -75,7 +75,7 @@ flora:
       min: 62
       max: 255
 ```
-For Flora IDs, you may either use the IDs of included flora, or the ID of a configured Custom Flora object.  
+For Flora IDs, you may either use the IDs of [included flora](../Included-Flora), or the ID of a configured [Custom Flora](../Flora-Configuration) object.  
 **This option can be abstracted.**  
 **This option is optional.**   
 
@@ -90,7 +90,7 @@ The percent chance that a chunk will attempt to generate trees. This option is u
 **This option is optional.** (Defaults to 0)   
 
 ### `trees`
-Weighted pool of trees to generate in this biome. Valid tree IDs can be found [here](../wiki/Terra-Tree-Types).
+Weighted pool of trees to generate in this biome. Valid tree IDs can be found [here](../Terra-Tree-Types).
 ```yaml
 trees:
   BIRCH: 5
