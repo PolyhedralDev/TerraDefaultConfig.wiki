@@ -57,7 +57,7 @@ The number of attempts to make generating Flora at an X/Z coordinate. This value
 **This option is optional.** (Defaults to 1)   
 
 ### `flora`
-The Flora to generate in this biome. Flora objects are selected from a [weighted pool](../Weighted-Pools).
+The Flora to generate in this biome. Flora objects are selected from a [weighted pool](./Weighted-Pools).
 ```yaml
 flora:
   # The ID of the Flora object to generate.
@@ -75,7 +75,7 @@ flora:
       min: 62
       max: 255
 ```
-For Flora IDs, you may either use the IDs of [included flora](../Included-Flora), or the ID of a configured [Custom Flora](../Flora-Configuration) object.  
+For Flora IDs, you may either use the IDs of [included flora](./Included-Flora), or the ID of a configured [Custom Flora](./Flora-Configuration) object.  
 **This option can be abstracted.**  
 **This option is optional.**   
 
@@ -90,7 +90,7 @@ The percent chance that a chunk will attempt to generate trees. This option is u
 **This option is optional.** (Defaults to 0)   
 
 ### `trees`
-Weighted pool of trees to generate in this biome. Valid tree IDs can be found [here](../Terra-Tree-Types).
+Weighted pool of trees to generate in this biome. Valid tree IDs can be found [here](./Terra-Tree-Types).
 ```yaml
 trees:
   BIRCH: 5
@@ -101,7 +101,7 @@ The above configuration would generate OAK trees 95% of the time, and BIRCH the 
 **This option is optional.**   
 
 ### `carving`
-List of [Carvers](../Carver-Configuration) that are able to carve a chunk, and the chance they will carve any chunk. **This is not a weighted pool** Multiple carvers can carve a single chunk.
+List of [Carvers](./Carver-Configuration) that are able to carve a chunk, and the chance they will carve any chunk. **This is not a weighted pool** Multiple carvers can carve a single chunk.
 ```yaml
 carving:
   - CAVE_SWAMP: 50
@@ -112,7 +112,7 @@ In the above example, the chunk has a 50% chance of being carved by CAVE_SWAMP, 
 **This option is optional.**   
 
 ### `ores`
-[Ores](../Ore-Configuration) that can generate in the chunk. Each ore is generated independently, with a minimum and maximum number of veins per chunk, and a minimum and max height.
+[Ores](./Ore-Configuration) that can generate in the chunk. Each ore is generated independently, with a minimum and maximum number of veins per chunk, and a minimum and max height.
 ```yaml
 ores:
   DIRT:
@@ -131,6 +131,6 @@ ores:
     min-height: 0
     max-height: 64
 ```
-The above example would generate 0-2 veins of an [Ore Config](../Ore-Configuration) with ID DIRT at Y-level 0 to 128, 5-15 veins of Ore with ID COAL at Y=0-128, and 2-8 veins of Ore with ID IRON at Y=0-64.   
+The above example would generate 0-2 veins of an [Ore Config](./Ore-Configuration) with ID DIRT at Y-level 0 to 128, 5-15 veins of Ore with ID COAL at Y=0-128, and 2-8 veins of Ore with ID IRON at Y=0-64.   
 **This option can be abstracted.**  
 **This option is optional.**   
