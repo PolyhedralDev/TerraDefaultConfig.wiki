@@ -20,7 +20,7 @@ The "friendly name" of the biome. This option is likely to be removed.
 **This option is REQUIRED.**   
 
 ### `noise-equation`
-The noise equation is arguably the most important part of the biome's config. It determines the appearance of the base terrain of the biome. It can be manipulated to crate anything you can possibly think of, floating islands, an underground Nether-like world, or simpler things like mountains or plains. More information, as well as a tutorial, can be found [here](../My-First-Noise-Equation).  
+The noise equation is arguably the most important part of the biome's config. It determines the appearance of the base terrain of the biome. It can be manipulated to crate anything you can possibly think of, floating islands, an underground Nether-like world, or simpler things like mountains or plains. More information, as well as a tutorial, can be found [here](./My-First-Noise-Equation).  
 **This option can be abstracted.**  
 **This option is REQUIRED.**   
 
