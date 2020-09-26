@@ -99,3 +99,38 @@ trees:
 The above configuration would generate OAK trees 95% of the time, and BIRCH the other 5%.  
 **This option can be abstracted.**  
 **This option is optional.**   
+
+### `carving`
+List of [Carvers](../Carver-Configuration) that are able to carve a chunk, and the chance they will carve any chunk. **This is not a weighted pool** Multiple carvers can carve a single chunk.
+```yaml
+carving:
+  - CAVE_SWAMP: 50
+  - CAVE: 25
+```
+In the above example, the chunk has a 50% chance of being carved by CAVE_SWAMP, and a 25% chance of being carved by CAVE. The two carvers *could* carve the same chunk, if their chances overlap.   
+**This option can be abstracted.**  
+**This option is optional.**   
+
+### `ores`
+[Ores](../Ore-Configuration) that can generate in the chunk. Each ore is generated independently, with a minimum and maximum number of veins per chunk, and a minimum and max height.
+```yaml
+ores:
+  DIRT:
+    min: 0
+    max: 2
+    min-height: 0
+    max-height: 128
+  COAL_ORE:
+    min: 5
+    max: 15
+    min-height: 0
+    max-height: 128
+  IRON_ORE:
+    min: 2
+    max: 8
+    min-height: 0
+    max-height: 64
+```
+The above example would generate 0-2 veins of an [Ore Config](../Ore-Configuration) with ID DIRT at Y-level 0 to 128, 5-15 veins of Ore with ID COAL at Y=0-128, and 2-8 veins of Ore with ID IRON at Y=0-64.   
+**This option can be abstracted.**  
+**This option is optional.**   
