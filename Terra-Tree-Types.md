@@ -7,7 +7,7 @@ Terra comes packaged with many tree types that can be used out of the box.
 |BROWN_MUSHROOM|Vanilla Giant Brown Mushroom|
 |CACTUS|Cactus, 1-4 blocks tall|
 |CHORUS_PLANT|Vanilla Chorus Plant|
-|DARK_OAK|Dark Oak tree|
+|DARK_OAK|Vanilla Dark Oak tree|
 |GIANT_OAK|Giant procedurally generated Oak tree (From BetterEnd)|
 |GIANT_SPRUCE|Giant procedurally generated Spruce tree (From BetterEnd)|
 |JUNGLE|Vanilla Giant Jungle tree|
