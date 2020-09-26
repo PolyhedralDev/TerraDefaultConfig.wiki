@@ -11,3 +11,4 @@
 * [Weighted Pools](../wiki/Weighted-Pools)
 ## Information
 * [Included Trees](../wiki/Terra-Tree-Types)
+* [Included Flora](../wiki/Included-Flora)
