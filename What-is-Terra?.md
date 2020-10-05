@@ -3,7 +3,7 @@ Terra is an incredibly powerful world generator for Bukkit. It allows you to cre
    
 Terra is completely config-defined. This means that Terra doesn't know what a Forest is, or an Ocean, or even what a cave is! All must be implemented via the advanced config system.  
    
-Terra's config system is intuitive and simple to learn, while also being the most powerful config system yet seen in a world generator. It is not cluttered full of poorly documented, seemingly random values like many other generators' configs are, each value has a purpose, and is needed. This makes Terra not only incredibly powerful, but intuitive and simple to learn at the same time.  
+Terra's config system is intuitive and simple to learn, while also being the most powerful config system yet seen in a world generator. It is not cluttered full of poorly documented, seemingly random values like many other generators' configs are, each value has a purpose, and *makes sense*. This makes Terra not only incredibly powerful, but intuitive and simple to learn at the same time.  
    
 ## How do I Get Started?
 To get started with Terra, take a look at our Getting Started guide! It will walk you through the basics of configuration, and provide a simple base config to get started with.  
