@@ -1,5 +1,5 @@
 # What
-Biome configs are found in the Terra/biomes directory. They are what brings together Flora, Palette, Ore, Tree, and Carver configs to create a section of the world, called a biome.
+Biome configs are found in the Terra/biomes directory. They are what brings together Flora, Palette, Ore, Tree, and Carver configs to create a section of the world, called a biome. They are found in the `biomes` folder within a config pack.
 
 # How
 ## Overview of options
