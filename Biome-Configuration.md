@@ -101,7 +101,7 @@ trees:
       # Maximum Y value tree is allowed to generate
       max: 84
   OAK:
-    weight: 9
+    weight: 19
     y:
       min: 58
       max: 84
