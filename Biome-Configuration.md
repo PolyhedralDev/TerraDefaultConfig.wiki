@@ -10,7 +10,7 @@ This option is optional. If it is included, it must hold the ID of an abstract b
 **This option is optional.**  
 
 ### `id`
-The ID of the biome. For example, `DEFAULT_CONFIG:PLAINS`. A namespace is not *required*, but is recommended to prevent config conflicts when mixing configs.  
+The ID of the biome. For example, `PLAINS`.
 **This option can NOT be abstracted.**  
 **This option is REQUIRED.**   
 
