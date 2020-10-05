@@ -2,8 +2,6 @@
 Biome configs are found in the Terra/biomes directory. They are what brings together Flora, Palette, Ore, Tree, and Carver configs to create a section of the world, called a biome. They are found in the `biomes` folder within a config pack.
 
 # How
-## Overview of options
-
 ### `extends`
 This option is optional. If it is included, it must hold the ID of an abstract biome to extend. If an abstractable option is missing from the current biome, the option from the super biome will be used.  
 **This option can NOT be abstracted.**  
@@ -60,14 +58,14 @@ The number of attempts to make generating Flora at an X/Z coordinate. This value
 The Flora to generate in this biome. Flora objects are selected from a [weighted pool](./Weighted-Pools).
 ```yaml
 flora:
-  # The ID of the Flora object to generate.
+  # Flora ID
   TALL_GRASS:
-    # The weight of that object in the biome's Flora pool.
+    # Pool weight
     weight: 15
     y:
-      # The minimum Y-level this Flora is able to spawn on in this biome.
+      # The minimum Y-level this Flora is allowed to generate
       min: 62
-      # The maximum Y-level this Flora is able to spawn on in this biome.
+      # The maximum Y-level this Flora is allowed to generate
       max: 255
   GRASS:
     weight: 85
@@ -90,11 +88,23 @@ The percent chance that a chunk will attempt to generate trees. This option is u
 **This option is optional.** (Defaults to 0)   
 
 ### `trees`
-Weighted pool of trees to generate in this biome. Valid tree IDs can be found [here](./Terra-Tree-Types).
+Weighted pool of trees to generate in this biome Configured like Flora. Valid tree IDs can be found [here](./Terra-Tree-Types).
 ```yaml
 trees:
-  BIRCH: 5
-  OAK: 95
+  # Tree ID
+  BIRCH:
+    # Pool weight
+    weight: 1
+    y:
+      # Minimum Y value tree is allowed to generate
+      min: 58
+      # Maximum Y value tree is allowed to generate
+      max: 84
+  OAK:
+    weight: 9
+    y:
+      min: 58
+      max: 84
 ```
 The above configuration would generate OAK trees 95% of the time, and BIRCH the other 5%.  
 **This option can be abstracted.**  
