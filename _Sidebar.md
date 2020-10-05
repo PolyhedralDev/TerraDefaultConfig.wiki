@@ -1,4 +1,6 @@
 ## [Home](../wiki/Home)
+## About
+* [What is Terra?](../wiki/What-is-Terra%3F)
 ## Configurations
 * [Biome Configuration](../wiki/Biome-Configuration)
 * [Biome Grid Configuration](../wiki/Biome-Grid-Configuration)
