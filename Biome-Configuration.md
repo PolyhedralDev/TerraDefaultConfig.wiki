@@ -32,7 +32,7 @@ A list of BlockPalettes to be used in the biome. List entries are parsed as `PAL
 Example:
 ```yaml
 palette:
-  - BEDROCK: 0
+  - "BLOCK:minecraft:bedrock": 0
   - BEDROCK_MOST: 1
   - BEDROCK_HALF: 2
   - BEDROCK_LITTLE: 3
@@ -40,7 +40,13 @@ palette:
   - RIVER_SHORE: 62
   - GRASSY: 255
 ```
-This palette config has a palette called BEDROCK at Y=0, then BEDROCK_MOST at Y=1, BEDROCK_HALF at Y=2, and BEDROCK_LITTLE at Y=3. Then, from Y=4 to Y=61, the palette RIVER_BOTTOM is used, at Y=62, RIVER_SHORE is used, then at Y=63 and above, GRASSY is used.  
+This palette config has a solid bedrock layer at Y=0, then a palette called BEDROCK_MOST at Y=1, BEDROCK_HALF at Y=2, and BEDROCK_LITTLE at Y=3. Then, from Y=4 to Y=61, the palette RIVER_BOTTOM is used, at Y=62, RIVER_SHORE is used, then at Y=63 and above, GRASSY is used.  
+This option is incredibly useful for things such as:
+* Creating bedrock at the top/bottom of the world
+* Defining custom blocks under sea-level
+* Biomes such as Mesa, where the type of block depends on Y-level.   
+
+Palette IDs can be prefixed with `BLOCK:` to signify a single-block palette. This way, you do not need to create a file for a palette containing just one layer and one block. For example, `BLOCK:minecraft:grass_block` would be interpreted as a palette containing just Grass Blocks.   
 **This option can be abstracted.**   
 **This option is REQUIRED.**   
 
@@ -144,3 +150,14 @@ ores:
 The above example would generate 0-2 veins of an [Ore Config](./Ore-Configuration) with ID DIRT at Y-level 0 to 128, 5-15 veins of Ore with ID COAL at Y=0-128, and 2-8 veins of Ore with ID IRON at Y=0-64.   
 **This option can be abstracted.**  
 **This option is optional.**   
+### `ocean`
+Various ocean configurations.
+```yaml
+ocean:
+  # Sea level. If terrain is empty below this level, it will be filled with the provided ocean palette.
+  level: 62
+  # Palette to use for ocean generation.
+  palette: "BLOCK:minecraft:water"
+```
+**This option can be abstracted.**  
+**This option is optional.** (The options shown above are the defaults)   
