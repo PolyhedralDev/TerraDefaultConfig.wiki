@@ -22,8 +22,8 @@ Therefore the probability that OPTION_A will be selected is `2/4`, or 50%.
 What if we want Option A to have a 60% chance of being selected? This requires manipulating the weights of all objects in the pool, since with B and C having a weight of 1, there is no integer weight that can be assigned to A that will give it a probability of 60%. What is usually done is that the weights are given a set sum that is easy to work with. Usually this is 100, since with a sum of 100, every object's weight is equal to the percent chance it will be selected. By applying this to the above example, we can produce this pool that has a 60% chance of A being selected:   
 ```yaml
 OPTION_A: 60
-OPTION_B: 15
-OPTION_C: 15
+OPTION_B: 20
+OPTION_C: 20
 ```
 
 ## Why
