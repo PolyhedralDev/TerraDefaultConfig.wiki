@@ -54,7 +54,7 @@ noise-equation: "-((y / 64)^2) + 1 + noise2(x, z) / 2"
 
 <img src="https://i.imgur.com/k9oGa2u.png" alt="Noise Terrain"/>
 
-Add some fauna and trees, and we now have a pretty nice Plains biome!
+Add some flora and trees, and we now have a pretty nice Plains biome!
 ```yaml
 noise-equation: "-((y / 64)^2) + 1 + noise2(x, z) / 2"
 id: "PLAINS"
