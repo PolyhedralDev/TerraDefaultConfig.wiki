@@ -8,7 +8,7 @@ This option is optional. If it is included, it must hold the ID of an abstract b
 **This option is optional.**  
 
 ### `id`
-The ID of the biome. For example, `PLAINS`.
+The ID of the biome. For example, `PLAINS`.   
 **This option can NOT be abstracted.**  
 **This option is REQUIRED.**   
 
