@@ -58,34 +58,41 @@ Add some fauna and trees, and we now have a pretty nice Plains biome!
 ```yaml
 noise-equation: "-((y / 64)^2) + 1 + noise2(x, z) / 2"
 id: "PLAINS"
-name: "Plains"
 
 palette:
   - GRASSY: 255
 vanilla: PLAINS
 
-flora-chance: 60
-flora:
-  TALL_GRASS:
-    weight: 160
-    y:
-      min: 62
-      max: 255
-  GRASS:
-    weight: 100
-    y:
-      min: 62
-      max: 255
-  SUNFLOWER:
-    weight: 8
-    y:
-      min: 62
-      max: 255
+erodible: true
 
-tree-chance: 5
-tree-density: 0
+flora:
+  chance: 60
+  attempts: 1
+  items:
+    TALL_GRASS:
+      weight: 160
+      y:
+        min: 62
+        max: 84
+    GRASS:
+      weight: 100
+      y:
+        min: 62
+        max: 84
+    POPPY:
+      weight: 8
+      y:
+        min: 62
+        max: 84
+
 trees:
-  OAK: 8
-  LARGE_OAK: 2
+  chance: 1
+  density: 1
+  items:
+    OAK:
+      weight: 1
+      y:
+        min: 58
+        max: 72
 ```
 <img src="https://i.imgur.com/Ml3lxUI.png" alt="Noise Terrain"/>
