@@ -3,6 +3,8 @@ Palettes](./Block-Palettes) page.
 
 Palette configurations are in the `palettes/` directory within a config pack.  
 
+## Configuration
+
 ### id
 The ID of the palette. Any string will work as an ID, though it is generally recommended to use UPPER_SNAKE_CASE for
 object IDs.
@@ -25,6 +27,8 @@ from layers. If false or not included, a pseudorandom number generator will be u
 
 ### frequency
 The frequency to use for the Simplex generator. Lower values produce more "blob-like" selections. Defaults to 0.02.
+
+***
 
 ## Example
 <details>
@@ -66,7 +70,6 @@ layers:
       - "minecraft:stone": 1
     layers: 1
 id: RIVER_BOTTOM
-name: "Sandy Palette"
 simplex: true
 frequency: 0.05
 seed: 3

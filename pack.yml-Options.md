@@ -1,6 +1,8 @@
 `pack.yml` is a required file located in the root of all Terra config packs. It defines universal pack options like biome
 blending, biome selection, and erosion.
 
+## Configuration
+
 ### id
 The ID of the config pack. This should be unique (not something generic like "overworld,"
 since users may wish to install multiple config packs).  

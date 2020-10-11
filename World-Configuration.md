@@ -19,6 +19,8 @@ are all used once, and only once.
     * `biome-z` - What color channel to use for BiomeGrid Z selection (image exports as `green`)
     * `zone` - What color channel to use for Biome Zone selection (image exports as `blue`)  
 
+***
+
 ## Example
 <details>
 <summary>Example Configuration</summary>
