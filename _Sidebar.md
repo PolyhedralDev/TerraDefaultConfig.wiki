@@ -2,7 +2,9 @@
 ## About
 * [What is Terra?](./What-is-Terra%3F)
 * [Config Packs](./Config-Packs)
-## Configurations
+* [Block Palettes](./Block-Palettes)
+## Configuration
+* [World Configuration](./World-Configuration)
 * [Pack Configuration](./pack.yml-Options)
 * [Biome Configuration](./Biome-Configuration)
 * [Biome Grid Configuration](./Biome-Grid-Configuration)
