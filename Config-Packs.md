@@ -1,4 +1,3 @@
-# Config Packs
 Config packs define a Terra world generator. They are YAML-based, and define all the necessary components to create a
 complete world generator with Terra. Users may install multiple config packs simultaneously, allowing the use of
 multiple Terra-based generators on the same server.  
