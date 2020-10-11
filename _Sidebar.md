@@ -1,4 +1,4 @@
-## [Home](../wiki/Home)
+## [Home](../Home)
 ## About
 * [What is Terra?](./What-is-Terra%3F)
 * [Config Packs](./Config-Packs)

@@ -1,5 +1,5 @@
 Block Palettes define a vertical slice of the world. They are lists of blocks, from which Terra picks based on the depth
-at a location. They are located in the `palettes` directory within a config pack.  
+at a location. They are located in the `palettes/` directory within a config pack.  
 Palettes define the blocks used to generate the world, and they are configured on a per-Biome basis. Biomes contain a
 list of Palettes, based on Y levels, allowing the user to control which blocks generate at *relative* depths, and
 *absolute* depths.

@@ -23,7 +23,7 @@ values are warmer. This allows you to group similar biomes together.
 ## Biome Zones
 A Biome Zone defines Biome *Grid* distribution in the world. Essentially, it adds a third dimension to Biome selection
 by "stacking" several Biome Grids on top of each other. A third continuous noise function pulls Biome Grids from the
-Zone configuration. For example, here is the Biome Zone config from the pack.yml page's example:
+Zone configuration. For example, here is the Biome Zone config from the [pack.yml](./pack.yml-Options) page's example:
 ```yaml
 grids:
   - OCEAN
@@ -49,5 +49,5 @@ world (The highest frequency in `pack.yml`).
 As mentioned above, each of a Biome Grid's axes usually has a scale assigned to it, like Temperature or Vegetation.
 Expanding this into the third dimension with Biome Zones opens up many possibilities. Using the *same scales* on all
 Grids ensures that similar biomes generate adjacent in the world. For example, if, in the `LAND` grid, there was a
-`TUNDRA` biome in slot (0, 0), then, in the `OCEAN` grid, it would be wise to put a `FROZEN_OCEAN` biome in the same
+`TUNDRA` biome in the slot (0, 0), then, in the `OCEAN` grid, it would be wise to put a `FROZEN_OCEAN` biome in the same
 slot, that way, the Tundra biome always borders frozen oceans.
