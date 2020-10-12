@@ -25,7 +25,7 @@ grid:
   - ["PLAINS", "PLAINS", "BIRCH_FOREST", "BIRCH_FOREST"]
   - ["DESERT", "DESERT", "SAVANNA", "SAVANNA"]
   - ["DESERT", "DESERT", "SAVANNA", "SAVANNA"]
-id: land
+id: LAND
 ```
 
 </details>

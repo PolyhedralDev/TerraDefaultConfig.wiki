@@ -4,9 +4,16 @@ multiple Terra-based generators on the same server.
 Config packs occupy the directory `plugins/Terra/packs/`. 
 
 ## Installing a Config Pack
-Installing a config pack is easy! Simply download your config pack, and drop it in the `plugins/Terra/packs/` directory.
-Then, open the world config for whatever world you wish to use the pack in, and set the `config` key to the ID of the
-pack. Stop your server, delete the corresponding world folder, and you're done!
+Installing a config pack is easy! First, download your config pack, and place it in the `plugins/Terra/packs/`
+directory. Then, open `bukkit.yml` (found in the root directory of your server), and add the following lines to the
+end of the file:
+```yaml
+worlds:
+  world_name:
+    generator: Terra:CONFIG_ID
+```
+where `world_name` is the name of the world you wish to assign the pack to, and `CONFIG_ID` is the ID of the pack.
+Finally, Stop your server, delete the world's folder, then restart your server.
 
 ## Creating a Custom Config Pack
 To use Terra to its full potential, you will probably want to create a custom config pack. While Terra has a very simple
