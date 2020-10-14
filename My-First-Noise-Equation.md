@@ -86,8 +86,7 @@ flora:
         max: 84
 
 trees:
-  chance: 1
-  density: 1
+  density: 20
   items:
     OAK:
       weight: 1
