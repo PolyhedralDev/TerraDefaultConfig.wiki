@@ -44,9 +44,13 @@ Please note that changing the generator will only change areas in your world tha
 There are numerous different settings that determine how your world looks like. Let's look at some basic examples to show you around.
 Please note that you can read the document from now on in two ways, depending on how you build your world: From large to small or from small to large. The sequence presented here is from large to small. You will first look at your world from far away and then configure more and more details. If you want to start the other way round, just jump to section [[TODO]] and go chapter by chapter back up in the text.
 
-## What's a world made of?
+## The largest scale: Biome Zones
 
-First of all, a world is made of Biomes such as Deserts and plains. So when deciding how your world looks like, you might want to first decide which biomes you have, how they are distributed and which can be neighbors to each other. Maybe you want a desert planet? Or a world with fiords where tall mountains are next to the sea? Or you want to avoid that a desert is next to ice fields? More details can be found in [[Biome-Selection]]
+Imagine you split your world into a chess-board like field, divided into squares, called "Zones". When a world is generated, Terra will pick a square and randomly assign it a specific Zone. You can define what type of zones you have (details here: [[Biome-Selection#biome-zones]]). A zone is defined as a collection of Biomes that are likely to be found next to each other such as Ocean, mountains and forest biomes. To make sure that the right zones are next to each other, you need to define a Zone list. Terra will only put zones next to each other as they are listed in the Zone list. 
+
+## 
+
+Within a Zone, the world is made of Biomes such as Deserts and plains. So when deciding how your world looks like, you might want to first decide which biomes you have, how they are distributed and which can be neighbors to each other. Maybe you want a desert planet? Or a world with fiords where tall mountains are next to the sea? Or you want to avoid that a desert is next to ice fields? More details can be found in [[Biome-Selection]]
 
 ## Managing individual Biomes
 
