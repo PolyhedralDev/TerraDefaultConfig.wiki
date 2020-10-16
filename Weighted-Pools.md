@@ -1,11 +1,10 @@
-# What
 A weighted pool is a way to randomly select one of many objects from a "pool" based on "weight".
 
 ## Pools
 A pool is a list of objects from which selections will be pulled.
 
 ## Weight
-Weight is the *relative* probability that any object will be selected from the pool. Each object in the pool has a weight, meaning that the chance of object O being selected from pool P is `weight(O)/sum(weight(P_n))`.
+Weight is the *relative* probability that any object will be selected from the pool. Each object in the pool has a weight, meaning the chance of object O being selected from pool P is `weight(O)/sum(weight(P_n))`.
 
 ## Example
 Here's an example pool:
@@ -26,5 +25,5 @@ OPTION_B: 20
 OPTION_C: 20
 ```
 
-## Why
+## Use Cases
 Sometimes, it is undesirable to have an equal probability of all objects being selected, so you may want to "weight" some objects higher, so they are selected more often.
