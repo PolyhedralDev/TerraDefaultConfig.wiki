@@ -1,6 +1,7 @@
 ## [Home](../Home)
 ## About
 * [What is Terra?](./What-is-Terra%3F)
+* [Getting Started?](./Getting-Started)
 * [Config Packs](./Config-Packs)
 * [Block Palettes](./Block-Palettes)
 * [Biome Selection](./Biome-Selection)
