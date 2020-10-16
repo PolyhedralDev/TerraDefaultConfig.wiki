@@ -50,11 +50,11 @@ First of all, a world is made of Biomes such as Deserts and plains. So when deci
 
 ## Managing individual Biomes
 
-For each Biome, you can set how they look like in many details
+For each Biome, you can set how they look like in many details. See [[Biome-Configuration]] for details.
 
 ## Between the Biomes
 
-You can set how Biomes connect to each other, how the transition from one to the other looks like.
+You can set how Biomes connect to each other, how the transition from one to the other looks like. For this, change the blend settings, see more at [[pack.yml-Options]]. 
 
 ## Plains, hills and mountains
 
