@@ -11,6 +11,9 @@ This section explains how you create your own configuration set that you then ca
 * make a copy of that `default` folder with a name of your choice, e.g. `gaia`, such as `/plugins/terra/packs/gaia`. Please note that `gaia` is just the name of the generator, not the world. This name will not be visible to your players.
 * in your new `gaia` folder, find the `pack.yml` and open it in a text editor
 * the first line, where it says `id: DEFAULT`, change it to `id: GAIA`
+
+Now that we have a new generator, we try to create a world with it.
+
 ## Changing your main world
 If you want this generator to change your default world, find the `bukkit.yml` file in your minecraft folder root and open it in a text editor. Then change the lines below `worlds` to this here:
 ```yaml
