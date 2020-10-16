@@ -51,8 +51,8 @@ location will be eroded.
 <details>
 <summary>Example Configuration</summary>
 
-An example config with 3 grids, `OCEAN`, `LAND`, and `MOUNTAIN`, and with biome blending and erosion enabled. The generator ID
-is `OVERWORLD_DEMO`.
+An example config with 3 grids, `OCEAN`, `LAND`, and `MOUNTAIN`, and with biome blending and erosion enabled.
+the generator ID is `OVERWORLD_DEMO`.
 ```yaml
 id: OVERWORLD_DEMO
 grids:
