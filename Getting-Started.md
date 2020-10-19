@@ -54,12 +54,17 @@ Since there are already many default icy, ocean or mountain biomes (and you can 
 
 Coming back to the maximum size point from before, the maximum list size in pack.yml is 4096 items. 
 
-Terra will go through that list and make sure that those grids are next to each other only in the sequence listed in pack.yml
+Terra will go through that list and make sure that those grids are next to each other only in the sequence listed in pack.yml. While there is a complext randomization happening the background to determine which biome in the end will be next to each other, the rules of the zone's grid list will always be followed.
+
+To start with, it's highly recommended to have Ocean biomes on the one end of the list and Mountain on the other with flat land in the middle, as in the default pack.
 
 ## Biome Grids
 
-Coming to the next level now, you have to configure the grids that you listed in your pack.yml. Essentially, you can now define a 2-D list of biomes that you think look good next to each other in order to make the grid look nice.
-[[Biome-Selection]]
+Coming to the next level of detail now, you have to configure the grids that you listed in your pack.yml. Essentially, you can now define a 2-D pattern of biomes that you think look good next to each other in order to make the grid look nice. For each entry on your list in pack.yml, you need to have a file in ```\plugins\Terra\packs\default\grids\``` such as ```ocean.yml```
+
+Within this file, there is a 2-dimensional list (hence a grid) of biomes that defines all the biomes that can appear in that grid. If biomes in this list are next to each other (vertically or horizontally), they will also have a chance to be next to each other in the real world. The neighboring biome will not be chosen by jumping diagonally.
+
+This list can be maximum the same length as the Zone file grid list (4096) in either direction, so quite huge if you need to. You can find more information about Biome Grids here: [[/Biome-Selection#biome-grids]]
 
 ## Managing individual Biomes
 
