@@ -42,19 +42,24 @@ Please note that changing the generator will only change areas in your world tha
 # Adjusting the generator
 
 There are numerous different settings that determine how your world looks like. Let's look at some basic examples to show you around.
-Please note that you can read the document from now on in two ways, depending on how you build your world: From large to small or from small to large. The sequence presented here is from large to small. You will first look at your world from far away and then configure more and more details. If you want to start the other way round, just jump to section [[TODO]] and go chapter by chapter back up in the text.
+Please note that you can read the document from now on in two ways, depending on how you build your world: From large to small or from small to large. The sequence presented here is from large to small. You will first look at your world from far away and then configure more and more details. 
 
 ## The largest scale: "The Zone"
 
-Similar like vanilla Minecraft, Terra has limits in creation size. For terra, it's a resource issue. Calculations how your world looks like become very slow from a certain size on. So Terra has a Zone in which biomes are configured to look nice next to each other, outside of that it's random. This Zone has sub-section that are configured so that you do not have environments next to each other that you don't want. While you configure your world to look as you like, for this documentation's sake, let's assume that you don't want to have deserts next to ice/snow or mountains right next to an ocean.
+Similar like vanilla Minecraft, Terra has limits in creation size. It's still able to creat huge worlds, but not infinite at the same quality. For terra, it's a computational resource issue. Calculations how your world looks like become very slow from a certain size on. So Terra has a Zone in which biomes are configured to look nice next to each other, outside of that it's random. 
 
-Since there are already many default icy, ocean or mountain biomes (and you can create tons more), it would not be meaningful to start manually configuring biomes at the largest scale. So let's rather define a collection of biomes that make up an environment, called a "grid". You could have an "ocean" grid, a "beach" grid or a "low mountain" and a "high mountain" grid. Each grid then will be built of all the biomes that you think make sens for that grid. A biome can appear in several grids. For your Zone, you can then define which of these grids can be next to each other in a list. This list can be found for the default pack in ```\plugins\Terra\packs\default\pack.yml```
+The main purpose of configuring a world on the larger scale is to make sure that you do not have weird types of biomes next to each other. While you configure your world to look as you like, for this documentation's sake, let's assume that you don't want to have deserts next to ice/snow or mountains right next to an ocean.
 
-Imagine you split your world into a chess-board like field, divided into squares called grids. When a world is generated, Terra will pick a square and randomly assign it a specific grid. You can define what type of grids you have (details here: [[Biome-Selection#biome-zones]]). A grid is defined as a collection of Biomes that are likely to be found next to each other such as Ocean, mountains and forest biomes. To make sure that the right grids are next to each other, you need to define a Zone list. Terra will only put grids next to each other as they are listed in the Zone list. 
+Since there are already many default icy, ocean or mountain biomes (and you can create tons more), it would not be meaningful to start manually configuring which biomes can be next to each other at the largest scale. So let's rather define a collection of biomes that make up an environment, called a biome "grid". You could have an "ocean" grid, a "beach" grid or a "low mountain" and a "high mountain" grid. Each grid then will be built of all the biomes that you think make sense for that grid. A biome can appear in several grids. For your Zone, you can then define which of these grids can be next to each other in a list. This list can be found for the default pack in ```\plugins\Terra\packs\default\pack.yml```. Details how to configure this list can be found here: [[Biome-Selection#biome-zones]].
 
-## 
+Coming back to the maximum size point from before, the maximum list size in pack.yml is 4096 items. 
 
-Within a Zone, the world is made of Biomes such as Deserts and plains. So when deciding how your world looks like, you might want to first decide which biomes you have, how they are distributed and which can be neighbors to each other. Maybe you want a desert planet? Or a world with fiords where tall mountains are next to the sea? Or you want to avoid that a desert is next to ice fields? More details can be found in [[Biome-Selection]]
+Terra will go through that list and make sure that those grids are next to each other only in the sequence listed in pack.yml
+
+## Biome Grids
+
+Coming to the next level now, you have to configure the grids that you listed in your pack.yml. Essentially, you can now define a 2-D list of biomes that you think look good next to each other in order to make the grid look nice.
+[[Biome-Selection]]
 
 ## Managing individual Biomes
 
