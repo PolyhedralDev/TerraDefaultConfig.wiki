@@ -42,7 +42,7 @@ Please note that changing the generator will only change areas in your world tha
 # Adjusting the generator
 
 There are numerous different settings that determine how your world looks like. Let's look at some basic examples to show you around.
-Please note that you can read the document from now on in two ways, depending on how you build your world: From large to small or from small to large. The sequence presented here is from large to small. You will first look at your world from far away and then configure more and more details. 
+We will look first at the largest scale and then go into details.
 
 ## The largest scale: "The Zone"
 
