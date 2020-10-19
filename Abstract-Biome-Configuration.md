@@ -1,1 +1,1 @@
-TODO: Explain abstration, demonstrate how abstract biomes are used.
+TODO: Explain abstraction, demonstrate how abstract biomes are used.

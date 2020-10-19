@@ -20,10 +20,14 @@ thought of as "zooming" th noise in or out. Here are some examples:
 
 * Frequency: 0.005:   
 <img src="https://i.imgur.com/VyJmIfL.png" alt="Simplex Noise" width="200"/>   
+
 * Frequency: 0.01:   
 <img src="https://i.imgur.com/yJQc3y2.png" alt="Simplex Noise" width="200"/>  
+
 * Frequency: 0.02:   
 <img src="https://i.imgur.com/ZAhpq4y.png" alt="Simplex Noise" width="200"/>   
+
+
 
 As the frequency increases, the noise "zooms out," resulting in faster changes.
 ## Simplex Fractal Noise
@@ -34,12 +38,17 @@ other, to produce a noisier result.
 
 * 1 Octave:   
 <img src="https://i.imgur.com/VyJmIfL.png" alt="Simplex Noise" width="200"/>   
+
 * 2 Octaves:   
 <img src="https://i.imgur.com/3rL2vs9.png" alt="Simplex Noise" width="200"/>   
+
 * 3 Octaves:   
 <img src="https://i.imgur.com/3rL2vs9.png" alt="Simplex Noise" width="200"/>   
+
 * 4 Octaves:   
 <img src="https://i.imgur.com/JDkFc8l.png" alt="Simplex Noise" width="200"/>   
+
+
 
 Remember that the number of octaves is the number of noise functions stacked on top of each other, and each additional
 function has a lower frequency, and is weighted lower.   
