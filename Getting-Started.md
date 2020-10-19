@@ -64,7 +64,7 @@ Coming to the next level of detail now, you have to configure the grids that you
 
 Within this file, there is a 2-dimensional list (hence a grid) of biomes that defines all the biomes that can appear in that grid. If biomes in this list are next to each other (vertically or horizontally), they will also have a chance to be next to each other in the real world. The neighboring biome will not be chosen by jumping diagonally.
 
-This list can be maximum the same length as the Zone file grid list (4096) in either direction, so quite huge if you need to. You can find more information about Biome Grids here: [[/Biome-Selection#biome-grids]]
+This list can be maximum the same length as the Zone file grid list (4096) in either direction, so quite huge if you need to. You can find more information about Biome Grids here: [[Biome-Selection#biome-grids]]
 
 ## Managing individual Biomes
 
