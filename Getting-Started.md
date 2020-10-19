@@ -59,7 +59,7 @@ Terra will go through that list and make sure that those grids are next to each 
 To start with, it's highly recommended to have Ocean biomes on the one end of the list and Mountain on the other with flat land in the middle, as in the default pack.
 
 ## Biome Grids
-<img align="right" height="300" src="https://i.imgur.com/FSmfxh4.png">
+<img align="right" height="250" src="https://i.imgur.com/FSmfxh4.png">
 Coming to the next level of detail now, you have to configure the grids that you listed in your pack.yml. Essentially, you can now define a 2-D pattern of biomes that you think look good next to each other in order to make the grid look nice. For each entry on your list in pack.yml, you need to have a file in `\plugins\Terra\packs\default\grids\` such as `ocean.yml`
 
 Within this file, there is a 2-dimensional list (hence a grid) of biomes that defines all the biomes that can appear in that grid. If biomes in this list are next to each other (vertically or horizontally), they will also have a chance to be next to each other in the real world. The neighboring biome will not be chosen by jumping diagonally.
