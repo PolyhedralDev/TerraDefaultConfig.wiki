@@ -283,3 +283,13 @@ This configuration is a classic, it defines several "deposits" (Dirt, Gravel, Di
 all Vanilla ores, at standard Y-levels and chances. This example assumes that [Ore configs](./Ore-Configuration) with
 the corresponding IDs have been set up.
 </details>
+
+
+# Super-Secret Advanced Options
+These options are for advanced users that wish to have more control over biomes.
+
+## prevent-smooth
+Enabling this option prevents this biome from receiving an additional layer of smoothing on top of the standard 
+4x4x4 trilinear interpolation. Enabling this option grants finer control over terrain generation, but will introduce
+terrain artifacts if you don't know how to properly handle the lack of extra smoothing!
+This option defaults to false, and cannot be abstracted.
