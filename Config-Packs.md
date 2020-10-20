@@ -16,7 +16,7 @@ where `world_name` is the name of the world you wish to assign the pack to, and 
 Finally, Stop your server, delete the world's folder, then restart your server.
 
 ## Creating a Custom Config Pack
-To use Terra to its full potential, you will probably want to create a custom config pack. While Terra has a very simple
-to understand, intuitive config system, this does **not** mean creating a decent config is an easy task! You will need
+To use Terra to its full potential, you will probably want to create a custom config pack. While Terra has a very
+intuitive config system, this does **not** mean creating a decent config is an easy task! You will need
 to put effort towards understanding all of Terra's components in order to be successful. Be sure to **ask for help** if
 you need it! We'll be happy to help you in our [Discord server](https://discord.gg/PXUEbbF).
