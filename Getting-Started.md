@@ -80,8 +80,6 @@ The Biome Zone can be a maximum of 4096 grids long.
 Since there are already many default icy, ocean or mountain biomes (and you can create tons more), it would not be
 meaningful to start manually configuring which biomes can be next to each other at the largest scale. So let's rather define a collection of biomes that make up an environment, called a biome "grid". You could have an "ocean" grid, a "beach" grid or a "low mountain" and a "high mountain" grid. Each grid then will be built of all the biomes that you think make sense for that grid. A biome can appear in several grids. For your Zone, you can then define which of these grids can be next to each other in a list. This list can be found for the default pack in `\plugins\Terra\packs\default\pack.yml`. Details how to configure this list can be found here: [[Biome-Selection#biome-zones]].
 
-Coming back to the maximum size point from before, the maximum list size in pack.yml is 4096 items. 
-
 Terra will go through that list and make sure that those grids are next to each other only in the sequence listed in pack.yml. While there is a complext randomization happening the background to determine which biome in the end will be next to each other, the rules of the zone's grid list will always be followed.
 
 To start with, it's highly recommended to have Ocean biomes on the one end of the list and Mountain on the other with flat land in the middle, as in the default pack.

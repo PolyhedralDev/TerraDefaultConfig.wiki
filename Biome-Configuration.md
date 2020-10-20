@@ -33,10 +33,12 @@ The ID of the Vanilla biome to use for this custom biome. A list of IDs can be f
 [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html).
 
 ## erodible
-A boolean value that defines whether this biome can be eroded.
+A boolean value that defines whether this biome can be eroded.   
+This value is optional (defaults to false) and **cannot** be abstracted,
 
 ## structures
-A list of structure config IDs that can generate in this biome.
+A list of structure config IDs that can generate in this biome.   
+This value is optional (defaults to an empty list) and can be abstracted.
 
 #Subsections
 
@@ -45,10 +47,11 @@ A list of Palettes to use in the biome. Each list entry contains a single key-va
 palette ID, and the value being the Y-level at which the palette *starts* to generate.   
 
 A shortcut exists for palettes that only contain a single block. Instead of creating a palette file for a
-single-block palette, you may simply include `BLOCK:minecraft:block_id` as a palette ID in this list.
+single-block palette, you may simply include `BLOCK:minecraft:block_id` as a palette ID in this list.    
+This value must be included, and can be abstracted.
 
 <details>
-<summary>Example Configuration</summary>
+<summary>Example Palette Configuration</summary>
 
 ```yaml
 palette:
@@ -62,6 +65,80 @@ a single-block palette containing just Bedrock will be generated.
 
 ## snow
 A list of Snow configurations to use in the biome. This allows you to configure different amounts of snow at different
-Y-levels.
+Y-levels. Each entry defined the minimum Y-value, maximum Y-value, and amount of snow to generate within that range.    
+This value must be included, and can be abstracted.
 
-TODO: flora, trees, carvers, structures, ores
+<details>
+<summary>Example Snow Configuration</summary>
+
+```yaml
+snow:
+  - min: 0
+    max: 120
+    chance: 50
+  - min: 120
+    max: 140
+    chance: 75
+  - min: 140
+    max: 255
+    chance: 100
+```
+
+This snow configuration generates 50% snow from Y=0-120, then 75% snow from Y=121-140, and 100% snow above Y=141.
+</details>
+
+## flora
+Various options that define the Flora to generate in this biome.    
+This value must be included, and can be abstracted.   
+Options:
+* `chance` - The chance each block will attempt to generate Flora. (Optional, defaults to 0).
+* `attempts` - The amount of times to attempt Flora generation (Optional, defaults to 1).   
+    This value is useful when a biome has many Flora types with conflicting heights/spawn criteria, since if spawning
+    fails, another type of Flora will attempt to generate.
+* `items` - Contains definitions for the types of Flora to generate in this biome, along with their weights and height
+    restrictions.
+    * `FLORA_ID` - The ID of a Flora object to generate in this biome. This can be either
+    [pre-included](./Included-Flora) flora, or a [custom](./Flora-Configuration) Flora object ID. Any number of Flora
+    objects may be defined in a biome.
+        * `weight` - The weight of this Flora object in this biome's Flora [pool](./Weighted-Pools).
+        * `y` - Height restrictions for this Flora object. 
+            * `min` - The minimum height at which this Flora object can generate.
+            * `max` - The maximum height at which this Flora object can generate.    
+
+
+<details>
+<summary>Example Flora Configuration</summary>
+
+```yaml
+flora:
+  chance: 60
+  attempts: 1
+  items:
+    TALL_GRASS:
+      weight: 29
+      y:
+        min: 62
+        max: 84
+    GRASS:
+      weight: 70
+      y:
+        min: 62
+        max: 84
+    SUNFLOWER:
+      weight: 1
+      y:
+        min: 62
+        max: 84
+```
+
+A standard Flora configuration, using all included Flora. All Flora items have the same height restrictions; they can
+only generate from Y levels 62 to 84.   
+`GRASS` is the most common, with a weight of 70/100 (70%).   
+`TALL_GRASS` has a weight of 29/100 (29%)    
+`SUNFLOWER` has a weight of 1/100 (1%).    
+
+Every block in this biome has a 60% chance of generating Flora, and generation will only be attempted once.
+</details>
+
+
+TODO: trees, carvers, structures, ores
