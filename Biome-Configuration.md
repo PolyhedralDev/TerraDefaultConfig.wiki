@@ -186,4 +186,26 @@ Every *fourth* block in this biome has a 25% chance of generating a Tree, meanin
 6.25% chance of generating a tree.
 </details>
 
-TODO: carvers, structures, ores
+## carving
+Options for Carvers in this biome.
+This option contains key-value pairs.   
+The key is a [Carver](./Carver-Configuration) ID, and the value is tha *chance per chunk* that carver will spawn in a
+chunk. **Carvers aren't stored in a weighted pool**, Each carver uses an independent calculation, therefore multiple
+carvers may spawn in the same chunk!
+<details>
+<summary>Example Carver Configuration</summary>
+
+```yaml
+carving:
+  CAVE: 30
+  RAVINE: 5
+  CAVERN: 5
+```
+This configuration defined 3 Carvers in this biome:
+* `CAVE` with a 30% chance of spawning per chunk.
+* `RAVINE` with a 5% chance of spawning per chunk.
+* `CAVERN` with a 5% chance of spawning per chunk.
+
+</details>
+
+TODO: structures, ores
