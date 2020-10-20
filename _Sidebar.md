@@ -14,8 +14,12 @@
 * [Ore Configuration](./Ore-Configuration)
 * [Carver Configuration](./Carver-Configuration)
 * [Flora Configuration](./Flora-Configuration)
+* [Tree Configuration](./Tree-Configuration)
+* [Structure Configuration](./Structure-Configuration)
 ## Tutorials
 * [Noise Equation](./My-First-Noise-Equation)
+* [Working with Structures](./Working-With-Structures)
+* [Noise](./Noise)
 * [Weighted Pools](./Weighted-Pools)
 ## Information
 * [Included Trees](./Terra-Tree-Types)

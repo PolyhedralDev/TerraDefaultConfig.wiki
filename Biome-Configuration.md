@@ -21,8 +21,8 @@ terrain. Variables and functions:
 * `noise2(x, z)` - Get 2D noise at an X and Z value. (Parameters can be expressions, e.g. `noise2(x/5, z*2)`).
 * `noise2(x, y, z)` - Get 3D noise at an X, Y and Z value. (Parameters can be expressions,
 e.g. `noise2(x/5, y^2, z*2)`).
-* Most standard functions are included (trig functions, `max(a, b)`, `min(a, b)`, `floor(x)`, `ceil(x)`, `round(x)`,
-etc.) If you want another function implemented, submit a PR to our
+* Terra includes most standard mathematical functions (trig functions, `max(a, b)`, `min(a, b)`, `floor(x)`, `ceil(x)`,
+`round(x)`, etc.) If you want another function implemented, submit a PR to our
 [Parsii fork](https://github.com/PolyhedralDev/parsii), or create an issue requesting it.    
 
 More info about setting up equations [here](./My-First-Noise-Equation).   
@@ -36,11 +36,11 @@ The ID of the Vanilla biome to use for this custom biome. A list of IDs can be f
 A boolean value that defines whether this biome can be eroded.   
 This value is optional (defaults to false) and **cannot** be abstracted,
 
-## structures
-A list of structure config IDs that can generate in this biome.   
-This value is optional (defaults to an empty list) and can be abstracted.
+# Subsections
 
-#Subsections
+## structures
+A list of [structure config](./Str) IDs that can generate in this biome.   
+This value is optional (defaults to an empty list) and can be abstracted.
 
 ## palette
 A list of Palettes to use in the biome. Each list entry contains a single key-value pair, with the key being the
@@ -99,8 +99,8 @@ Options:
 * `items` - Contains definitions for the types of Flora to generate in this biome, along with their weights and height
     restrictions.
     * `FLORA_ID` - The ID of a Flora object to generate in this biome. This can be either
-    [pre-included](./Included-Flora) flora, or a [custom](./Flora-Configuration) Flora object ID. Any number of Flora
-    objects may be defined in a biome.
+    [pre-included](./Included-Flora) flora, or a [custom](./Flora-Configuration) Flora object ID. A biome may have any
+    number of Flora objects defined.
         * `weight` - The weight of this Flora object in this biome's Flora [pool](./Weighted-Pools).
         * `y` - Height restrictions for this Flora object. 
             * `min` - The minimum height at which this Flora object can generate.
@@ -150,8 +150,8 @@ Options:
 * `items` - Contains definitions for the types of Trees to generate in this biome, along with their weights and height
     restrictions.
     * `TREE_ID` - The ID of a Tree object to generate in this biome. This can be either
-    [pre-included](./Terra-Tree-Types) trees, or a [custom](./Tree-Configuration) Tree object ID. Any number of Tree
-    objects may be defined in a biome.
+    [pre-included](./Terra-Tree-Types) trees, or a [custom](./Tree-Configuration) Tree object ID. A biome may have any
+    number of Tree objects defined.
         * `weight` - The weight of this Tree object in this biome's Tree [pool](./Weighted-Pools).
         * `y` - Height restrictions for this Tree object. 
             * `min` - The minimum height at which this Tree object can generate.
@@ -192,6 +192,7 @@ This option contains key-value pairs.
 The key is a [Carver](./Carver-Configuration) ID, and the value is tha *chance per chunk* that carver will spawn in a
 chunk. **Carvers aren't stored in a weighted pool**, Each carver uses an independent calculation, therefore multiple
 carvers may spawn in the same chunk!
+
 <details>
 <summary>Example Carver Configuration</summary>
 
@@ -208,4 +209,77 @@ This configuration defined 3 Carvers in this biome:
 
 </details>
 
-TODO: structures, ores
+## ores
+A set of entries that each define an [Ore](./Ore-Configuration) object to generate, how much of it to generate, and the maximum and minimum
+Y-levels at which veins may generate.   
+Options:
+* `ORE_ID` - The ID of the Ore object to generate.
+    * `min` - The minimum number of veins to generate per chunk.
+    * `max` - The maximum number of veins to generate per chunk.
+    * `min-y` - The minimum Y-level at which veins may begin.
+    * `max-y` - The maximum Y-level at which veins may begin.
+<details>
+<summary>Example Ore Configuration</summary>
+
+```yaml
+ores:
+  DIRT:
+    min: 0
+    max: 1
+    min-height: 0
+    max-height: 84
+  GRAVEL:
+    min: 0
+    max: 1
+    min-height: 0
+    max-height: 84
+  DIORITE:
+    min: 0
+    max: 1
+    min-height: 0
+    max-height: 84
+  ANDESITE:
+    min: 0
+    max: 1
+    min-height: 0
+    max-height: 84
+  GRANITE:
+    min: 0
+    max: 1
+    min-height: 0
+    max-height: 84
+  COAL_ORE:
+    min: 4
+    max: 8
+    min-height: 0
+    max-height: 84
+  IRON_ORE:
+    min: 2
+    max: 6
+    min-height: 0
+    max-height: 64
+  GOLD_ORE:
+    min: 1
+    max: 3
+    min-height: 0
+    max-height: 32
+  LAPIS_ORE:
+    min: 1
+    max: 2
+    min-height: 0
+    max-height: 32
+  REDSTONE_ORE:
+    min: 1
+    max: 2
+    min-height: 0
+    max-height: 16
+  DIAMOND_ORE:
+    min: 1
+    max: 1
+    min-height: 0
+    max-height: 16
+```
+This configuration is a classic, it defines several "deposits" (Dirt, Gravel, Diorite, Andesite, Granite), as well as
+all Vanilla ores, at standard Y-levels and chances. This example assumes that [Ore configs](./Ore-Configuration) with
+the corresponding IDs have been set up.
+</details>
