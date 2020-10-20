@@ -75,13 +75,14 @@ This value must be included, and can be abstracted.
 snow:
   - min: 0
     max: 120
-    chance: 50
+    # Chance is per 100
+    chance: 50 # 50%
   - min: 120
     max: 140
-    chance: 75
+    chance: 75 # 75%
   - min: 140
     max: 255
-    chance: 100
+    chance: 100 # 100%
 ```
 
 This snow configuration generates 50% snow from Y=0-120, then 75% snow from Y=121-140, and 100% snow above Y=141.
@@ -91,7 +92,7 @@ This snow configuration generates 50% snow from Y=0-120, then 75% snow from Y=12
 Various options that define the Flora to generate in this biome.    
 This value must be included, and can be abstracted.   
 Options:
-* `chance` - The chance each block will attempt to generate Flora. (Optional, defaults to 0).
+* `chance` - The chance (per 100) each block will attempt to generate Flora. (Optional, defaults to 0).
 * `attempts` - The amount of times to attempt Flora generation (Optional, defaults to 1).   
     This value is useful when a biome has many Flora types with conflicting heights/spawn criteria, since if spawning
     fails, another type of Flora will attempt to generate.
@@ -140,5 +141,49 @@ only generate from Y levels 62 to 84.
 Every block in this biome has a 60% chance of generating Flora, and generation will only be attempted once.
 </details>
 
+## trees
+Various options that define Tree generation in this biome.
+This value must be included, and can be abstracted.   
+Options:
+* `density` - The chance (per 1000) every fourth block will attempt to generate a Tree. (Optional, defaults to 0).    
+    (Since this value is every *fourth* block, it can be thought of as out of 4000).
+* `items` - Contains definitions for the types of Trees to generate in this biome, along with their weights and height
+    restrictions.
+    * `TREE_ID` - The ID of a Tree object to generate in this biome. This can be either
+    [pre-included](./Terra-Tree-Types) trees, or a [custom](./Tree-Configuration) Tree object ID. Any number of Tree
+    objects may be defined in a biome.
+        * `weight` - The weight of this Tree object in this biome's Tree [pool](./Weighted-Pools).
+        * `y` - Height restrictions for this Tree object. 
+            * `min` - The minimum height at which this Tree object can generate.
+            * `max` - The maximum height at which this Tree object can generate.    
 
-TODO: trees, carvers, structures, ores
+
+<details>
+<summary>Example Tree Configuration</summary>
+
+```yaml
+trees:
+  density: 250
+  items:
+    OAK:
+      weight: 8
+      y:
+        min: 58
+        max: 84
+    LARGE_OAK:
+      weight: 2
+      y:
+        min: 58
+        max: 84
+```
+
+A standard Tree configuration, potentially useful for a forest. It uses all included Trees. All Tree items have the
+same height restrictions; they can only generate from Y levels 58 to 84.   
+`OAK` is the most common, with a weight of 8/10 (80%).   
+`LARGE_OAK` has a weight of 2/10 (20%).    
+
+Every *fourth* block in this biome has a 25% chance of generating a Tree, meaning *every* block in this biome has a
+6.25% chance of generating a tree.
+</details>
+
+TODO: carvers, structures, ores
