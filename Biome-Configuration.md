@@ -5,7 +5,7 @@ Biome configurations are in the `biomes/` directory within a config pack.
 # Main options
 
 ## id
-The ID of the biome. Any string will work as an ID, though it is generally recommended to use UPPER_SNAKE_CASE for
+The ID of this Biome. Any string will work as an ID, though it is generally recommended to use UPPER_SNAKE_CASE for
 object IDs.
 
 ## extends
