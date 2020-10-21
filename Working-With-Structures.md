@@ -84,7 +84,7 @@ Pull the block down to the floor.
 ***
 ### N
 N is an integer that represents the offset from the ceiling/floor. A value of zero replaces the block in the
-ceiling/floor, a value of 1 is 1 block upwards, etc. Negative values are allowed.
+ceiling/floor, a value of 1 is 1 block upwards, etc. This value can be negative.
 ***
 ## minecraft:whatever
 This placeholder has been used in all the examples. It represents the block ID that the Magic Sign is to be replaced
