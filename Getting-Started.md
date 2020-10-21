@@ -1,6 +1,8 @@
 This guide will outline process of creating your own world!
 This guide assumes that you have a running minecraft server with Terra installed and working.
 
+**This guide is a work in progress.**
+
 # Preparation
 
 This section goes over basic workspace setup, and creating a config from a template. See [Config Packs](./Config-Packs)
