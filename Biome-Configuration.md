@@ -96,6 +96,11 @@ Options:
 * `attempts` - The amount of times to attempt Flora generation (Optional, defaults to 1).   
     This value is useful when a biome has many Flora types with conflicting heights/spawn criteria, since if spawning
     fails, another type of Flora will attempt to generate.
+* `simplex` - Options to distribute Flora using Simplex noise
+    * `enable` - Whether to use Simplex noise to distribute Flora (When false, pseudorandom is used). (Optional, defaults
+    to false).
+    * `frequency` - Frequency of the Simplex noise generator. (Optional, defaults to 0.1).
+    * `seed` - Seed of the Simplex noise generator (Optional, defaults to 2403).
 * `items` - Contains definitions for the types of Flora to generate in this biome, along with their weights and height
     restrictions.
     * `FLORA_ID` - The ID of a Flora object to generate in this biome. This can be either
