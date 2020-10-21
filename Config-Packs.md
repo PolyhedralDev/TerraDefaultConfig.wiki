@@ -15,6 +15,9 @@ worlds:
 where `world_name` is the name of the world you wish to assign the pack to, and `CONFIG_ID` is the ID of the pack.
 Finally, Stop your server, delete the world's folder, then restart your server.
 
+Pro Tip: Terra comes pre-packaged with a default config. To use the default config without needing to download/install
+any other config packs, set the Generator ID to `Terra:DEFAULT`.
+
 ## Creating a Custom Config Pack
 To use Terra to its full potential, you will probably want to create a custom config pack. While Terra has a very
 intuitive config system, this does **not** mean creating a decent config is an easy task! You will need
