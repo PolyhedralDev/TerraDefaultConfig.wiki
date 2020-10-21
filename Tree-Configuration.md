@@ -1,4 +1,4 @@
-This page discusses the configuration of **Custom** Structure Trees. For information on included treed, see the
+This page discusses the configuration of **Custom** Structure Trees. For information on included trees, see the
 [Trees](./Terra-Tree-Types) page.
 
 Tree configurations are in the `trees/trees/` directory within a config pack.    
@@ -18,8 +18,8 @@ negative.
 A list of Block IDs that this tree can spawn on
 
 ## files
-A [weighted pool](./Weighted-Pools) of filenames (sans `.tstructure`) and their weights. The files must be located
-in the Tree data directory (`trees/data/`).
+A [weighted pool](./Weighted-Pools) of [structure](./Working-With-Structures) filenames (sans `.tstructure`) and their
+weights. The files must be located in the Tree data directory (`trees/data/`).
 
 # Example
 <details>

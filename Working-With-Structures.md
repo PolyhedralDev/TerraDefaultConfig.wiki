@@ -89,3 +89,8 @@ ceiling/floor, a value of 1 is 1 block upwards, etc. This value can be negative.
 ## minecraft:whatever
 This placeholder has been used in all the examples. It represents the block ID that the Magic Sign is to be replaced
 with. It occupies the last 2 lines of the sign, so if you run out of space on one, carry over to the next.
+
+# Miscellaneous
+## Loot
+To assign a container a Loot ID (used during configuration), put any number of any item in the first slot of the
+inventory. The Loot ID will be the same as the number of items in the first slot. (Default is zero, duh).
