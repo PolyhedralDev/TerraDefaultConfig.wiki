@@ -3,7 +3,7 @@ Palettes](./Block-Palettes) page.
 
 Palette configurations are in the `palettes/` directory within a config pack.  
 
-# Configuration
+# Options
 
 ## id
 The ID of the palette. Any string will work as an ID, though it is generally recommended to use UPPER_SNAKE_CASE for
@@ -30,7 +30,7 @@ The frequency to use for the Simplex generator. Lower values produce more "blob-
 
 ***
 
-# Example
+# Examples
 <details>
 <summary>Example Palette</summary>
 

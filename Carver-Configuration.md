@@ -1,3 +1,11 @@
+Carver configurations are in the `carving/` directory within a config pack.   
+Carvers "carve" out sections of a world after generation. They are typically used to create caves and ravines.   
+A carver is essentially an ellipse. This ellipse then moves around the world on a randomly determined path (called a
+worm), carving out where it moves.
+
+
+# Options
+
 ## id
 The ID of this Carver. Any string will work as an ID, though it is generally recommended to use UPPER_SNAKE_CASE for
 object IDs.
