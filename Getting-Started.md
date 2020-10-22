@@ -96,12 +96,10 @@ This list can be maximum the same length as the Zone file grid list (4096) in ei
 
 ## Managing individual Biomes
 
-For each Biome, you can set how they look like in many details. See [[Biome-Configuration]] for details.
+Biomes have several components, See [[Biome-Configuration]] for details. Some introduction of components here:
 
-## Between the Biomes
+### Surface formation
 
-You can set how Biomes connect to each other, how the transition from one to the other looks like. For this, change the blend settings, see more at [[pack.yml-Options]]. 
+Minecraft worlds are dimensioned by X, Y and Z coordinates. Y is the height, the other two are North-South (X) and East-West (Z). Terra uses a so-called noise function that calculates how the world looks like. 
 
-## Plains, hills and mountains
 
-The surface texture of your world is different for each Biome. In order to change how a biome's surface looks like, you need to do a bit of math. Luckily, there are tool to help us. For detailed instructions, check out [[My First Noise equation]]
