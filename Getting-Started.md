@@ -3,7 +3,7 @@ This guide assumes that you have a running minecraft server with Terra installed
 
 **This guide is a work in progress.**
 
-# Preparation
+# Preparationne
 
 This section goes over basic workspace setup, and creating a config from a template. See [Config Packs](./Config-Packs)
 for more information on config packs.   

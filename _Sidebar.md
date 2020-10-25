@@ -1,4 +1,4 @@
-## [Home](../Home)
+## [Home](./)
 ## About
 * [What is Terra?](./What-is-Terra%3F)
 * [Getting Started](./Getting-Started)
