@@ -30,7 +30,7 @@ noise-equation: "(-y/64)+1 + noise2(x, z)"
 This equation adds the 2D Simplex noise fetched from the X and Z coordinates to the linear equation we defined previously. Now, our world looks like this:  
 <img src="https://i.imgur.com/PoPslME.png" alt="Noise Terrain"/>
 ### Hold on, what exactly is happening there?
-Basically, since we are adding the result of the Simplex Noise (Which ranges from approximately -1.2 to 1.2 and follows a [Gaussian Distribution](https://en.wikipedia.org/wiki/Normal_distribution)) to the original equation, we are "offsetting" the base height (Y=63) of the terrain by whatever the result of the Simplex operation is. This creates nice hills/mountains in our terrain, and grants us many configuration possibilities!
+Basically, since we are adding the result of the Simplex Noise (Which ranges from -1.0 to 1.0 and follows a [Gaussian Distribution](https://en.wikipedia.org/wiki/Normal_distribution)) to the original equation, we are "offsetting" the base height (Y=63) of the terrain by whatever the result of the Simplex operation is. This creates nice hills/mountains in our terrain, and grants us many configuration possibilities!
 ### Too hilly. How can we get flatter terrain?
 Divide the noise result by a number, of course! Here's a new equation, which divides the noise value by 2:
 ```yaml
