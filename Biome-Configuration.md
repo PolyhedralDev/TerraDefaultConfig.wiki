@@ -33,13 +33,13 @@ The ID of the Vanilla biome to use for this custom biome. A list of IDs can be f
 [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html).
 
 ## erodible
-A boolean value that defines whether this biome can be eroded.   
+A boolean value that defines whether this biome can be [eroded](./pack.yml-Options#erode).   
 This value is optional (defaults to false) and **cannot** be abstracted,
 
 # Subsections
 
 ## structures
-A list of [structure config](./Str) IDs that can generate in this biome.   
+A list of [structure config](./Structure-Configuration) IDs that can generate in this biome.   
 This value is optional (defaults to an empty list) and can be abstracted.
 
 ## palette
