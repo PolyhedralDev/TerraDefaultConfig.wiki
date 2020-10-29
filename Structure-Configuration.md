@@ -36,5 +36,6 @@ Example of width and padding in a padded grid. Black dots represent structure sp
 ## loot
 Loot tables to use for this structure. Keys represent [Loot Table IDs](Working-With-Structures#Loot), and values
 represent the loot table file to use (sans `.json`).    
-Loot table files go in the `structures/loot` directory. They can be generated with any Vanilla loot table
-generation utility, as they are a re-implementation of Vanilla loot table syntax.
+Loot table files go in the `structures/loot` directory. They can be generated with any Vanilla [loot table
+generation utility](https://amaury.carrade.eu/minecraft/loot_tables), as they are a re-implementation of Vanilla loot
+table syntax.
