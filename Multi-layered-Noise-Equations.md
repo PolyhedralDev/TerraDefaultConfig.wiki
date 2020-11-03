@@ -6,7 +6,7 @@ There is a simple example in the [[nether delta biome config|https://github.com/
 
 `noise-equation: "if(y, abs(y-64)/128 + noise3(x*1.5, y*2, z*1.5)*3, 1)"`
 
-This example has a so-called "ternary if". It follow the principle `if A is not 0 then do B, otherwise do C`. It's written in the biome config as `if(A, B, c)`. If we translate the noise equation accordingly, we get this here:
+This example has a so-called "ternary if". It follow the principle `if A is not 0 then do B, otherwise do C`. It's written in the biome config as `if(A, B, C)`. If we translate the noise equation accordingly, we get this here:
 
 if `y is not 0` then use the function `abs(y-64)/128 + noise3(x*1.5, y*2, z*1.5)*3`, otherwise just output `1`
 or reversed:
