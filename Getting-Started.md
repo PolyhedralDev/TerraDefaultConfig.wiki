@@ -104,7 +104,7 @@ Minecraft worlds are dimensioned by X, Y and Z coordinates. Y is the height, the
 
 ### Water level
 
-Biomes by default have a water level. If the surface goes below that, it will fill the empty area below that height with water. If you do not want to have any water level in your biome, add 
+Biomes by default have a water level at height 62 and will fill the empty area below that height with water (except caves of course). If you do not want to have any water level in your biome, add 
 
     ocean:
       level: -1
