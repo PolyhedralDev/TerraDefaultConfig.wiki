@@ -102,4 +102,14 @@ Biomes have several components, See [[Biome-Configuration]] for details. Some in
 
 Minecraft worlds are dimensioned by X, Y and Z coordinates. Y is the height, the other two are North-South (X) and East-West (Z). Terra uses a so-called noise function that calculates how the world looks like. 
 
+### Water level
+
+Biomes by default have a water level. If the surface goes below that, it will fill the empty area below that height with water. If you do not want to have any water level in your biome, add 
+
+    ocean:
+      level: -1
+to the biome config.
+
+
+
 
