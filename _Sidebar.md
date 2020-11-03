@@ -19,7 +19,7 @@
 ## Tutorials
 * [Noise Equation](./My-First-Noise-Equation)
 * [Working with Structures](./Working-With-Structures)
-* [Noise](./Noise)
+* [Noise](./Noise) and [Noise 2.0] (./Multi-layered-Noise-Equations)
 * [Weighted Pools](./Weighted-Pools)
 ## Information
 * [Included Trees](./Terra-Tree-Types)
