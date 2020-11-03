@@ -95,3 +95,5 @@ trees:
         max: 72
 ```
 <img src="https://i.imgur.com/Ml3lxUI.png" alt="Noise Terrain"/>
+
+If you want to go to the next level, please take a look at [[Multi-layered-Noise-Equations]]
