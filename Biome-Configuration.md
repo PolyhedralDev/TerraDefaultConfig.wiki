@@ -298,3 +298,9 @@ Enabling this option prevents this biome from receiving an additional layer of s
 4x4x4 trilinear interpolation. Enabling this option grants finer control over terrain generation, but will introduce
 terrain artifacts if you don't know how to properly handle the lack of extra smoothing!
 This option defaults to false, and cannot be abstracted.
+
+## ocean
+Options for the ocean in this biome.
+* `level` - Y-value at which to generate oceans. Ocean will be generated at locations that would be air, and are below
+this Y-value. Defaults to 62.
+* `palette` - Palette to generate Ocean with. Defaults to a single-block palette containing Water.
