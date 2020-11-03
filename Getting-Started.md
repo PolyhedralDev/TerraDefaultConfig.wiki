@@ -100,7 +100,7 @@ Biomes have several components, See [[Biome-Configuration]] for details. Some in
 
 ### Surface formation
 
-Minecraft worlds are dimensioned by X, Y and Z coordinates. Y is the height, the other two are North-South (X) and East-West (Z). Terra uses a so-called noise function that calculates how the world looks like. 
+Minecraft worlds are dimensioned by X, Y and Z coordinates. Y is the height, the other two are North-South (X) and East-West (Z). Terra uses a so-called [noise function](./My-First-Noise-Equation) that calculates how the world looks like. 
 
 ### Water level
 
