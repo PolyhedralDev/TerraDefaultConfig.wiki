@@ -65,6 +65,6 @@ once we include that output in the function above, we get the following:
 
 What this essentially does is giving the floating islands will have a steep bottom (below 150) and a flat top (at and above 151). 
 
-#To sum up:
+# To sum up:
 
 It's only up to you how complex you get in defining layers in your world. 
