@@ -30,7 +30,7 @@ This one does not only add 2 functions as output but also a function to check wh
     else do
       ((-((y / 63)^2)) + 1) + |(noise2(x, z) / 3) + 0.1|)
 That looks complicated. Let's go step by step: 
-The condition is `max(y-96, 0)`. Let's put that into a (graphing calculator)[https://www.desmos.com/calculator] and see what it gives us back:
+The condition is `max(y-96, 0)`. Let's put that into a [graphing calculator](https://www.desmos.com/calculator) and see what it gives us back:
 
 ![condition graph](https://i.imgur.com/otucGow.jpg)
 
