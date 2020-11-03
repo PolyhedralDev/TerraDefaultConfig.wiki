@@ -1,5 +1,7 @@
 As we have demonstrated in [[My-First-Noise-Equation]], you can determine how your biome looks like with a function. There is however also the possibility to define multiple functions that are used when certain conditions are met, such as for certain heights.
 
+# A simple condition
+
 There is a simple example in the [[nether delta biome config|https://github.com/PolyhedralDev/TerraDefaultConfig/blob/final-config/packs/nether/biomes/delta.yml#L1]]: 
 
 `noise-equation: "if(y, abs(y-64)/128 + noise3(x*1.5, y*2, z*1.5)*3, 1)"`
@@ -13,7 +15,11 @@ if `y = 0` output `1`, otherwise `abs(y-64)/128 + noise3(x*1.5, y*2, z*1.5)*3`
 As we read before, the only question that this function tries to answer is if we have solid blocks or air. Positive outputs return blocks, (e.g. a 1), negative outputs return air.
 
 So in this case we will have a solid layer of blocks at height zero and something else everywhere above that, depending on that function given.
-This is a relatively simple example since it includes only a fixed solid layer (good for bedrock for example) and another function. We can get much more complex however by providing multiple functions per height. This is demonstrated in the [[plains-sky biome|https://github.com/PolyhedralDev/Terra/blob/92cdcba9f37154e581225100a3cba283560e666e/src/main/resources/default-config/biomes/plains_sky.yml#L4]]:
+This is a relatively simple example since it includes only a fixed solid layer (good for bedrock for example) and another function. 
+
+# Going all in
+
+We can get much more complex however by providing multiple functions per height. This is demonstrated in the [[plains-sky biome|https://github.com/PolyhedralDev/Terra/blob/92cdcba9f37154e581225100a3cba283560e666e/src/main/resources/default-config/biomes/plains_sky.yml#L4]]:
 
 `noise-equation: "if(max(y-96, 0), -(if(max(y-150, 0), |y-150|, |y-150|/16)) - 0.25 + (noise2(x*3, z*3)*3), ((-((y / 63)^2)) + 1) + |(noise2(x, z) / 3) + 0.1|)"`
 
