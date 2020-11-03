@@ -18,8 +18,9 @@
 * [Structure Configuration](./Structure-Configuration)
 ## Tutorials
 * [Noise Equation](./My-First-Noise-Equation)
+* [Advanced Noise Equations](./Multi-layered-Noise-Equations)
 * [Working with Structures](./Working-With-Structures)
-* [Noise](./Noise) and [Noise 2.0](./Multi-layered-Noise-Equations)
+* [Noise](./Noise) 
 * [Weighted Pools](./Weighted-Pools)
 ## Information
 * [Included Trees](./Terra-Tree-Types)
