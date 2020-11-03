@@ -42,7 +42,9 @@ The condition is `max(y-96, 0)`. Let's put that into a [graphing calculator](htt
 
 As we can see, every value is zero at and below 96 and positive above it (97 and more). So the condition will do the second function below 97 height and the first at 97 and above. 
 
-What we see here is that there is even another, nested conditional function inside the second argument: `-(if(max(y-150, 0), |y-150|, |y-150|/16)) - 0.25 + (noise2(x*3, z*3)*3)`. So what this does is:
+The second function is a function that just makes the land below the islands. Let's focus on the first one since it does not only define a surface at a certain height, but on top of it how the underside of the islands looks like.
+
+This is achieved by even another, nested conditional function inside the second argument: `-(if(max(y-150, 0), |y-150|, |y-150|/16)) - 0.25 + (noise2(x*3, z*3)*3)`. So what this does is:
 
 `-(condition) - 0.25 + (noise2(x*3, z*3)*3)`
 
