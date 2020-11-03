@@ -1,4 +1,4 @@
-As we have demonstrated in [[My-First-Noise-Equation]], you can determine how your biome looks like with a function. There is however also the possibility to define multiple functions that are used when certain conditions are met, such as for certain heights.
+As we have demonstrated in [Noise Equations](./My-First-Noise-Equation), you can determine how your biome looks like with a function. There is however also the possibility to define multiple functions that are used when certain conditions are met, such as for certain heights.
 
 # A simple condition
 
