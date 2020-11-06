@@ -38,7 +38,10 @@ This value is required.
 
 ## update
 Whether to update the physics on blocks generated in the vein. This is required if you want liquid veins to have physics (to flow after generation). **Do not** enable this unless physics is required, as it *will* cause lag on large veins!      
-This value is optional. (Defaults false)  
+This value is optional. (Defaults false)
+
+## cross-chunks
+Whether ore veins are able to cross chunk borders. Disabling this may help increase performance. Defaults to true.  
 
 # Debugging
 Ore veins can be generated live using the `/te ore <ID>` command. This command will generate a vein of <ID> ore at the location you are looking at. It will only replace materials in the `replaceable` list, so make sure you're looking somewhere it can generate!

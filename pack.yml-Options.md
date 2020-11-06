@@ -8,7 +8,7 @@ The ID of the config pack. This should be unique (not something generic like "ov
 since users may wish to install multiple config packs).  
 World configs use this ID to identify which config pack is to be used in the world.
 
-### grids
+### ENTITY_FEATURE
 A list of BiomeGrid IDs, which makes up the third dimension "zone" axis of biome selection. Generally, this section is
 the lowest-frequency biome axis, and is used to differentiate between very different BiomeGrids, such as ocean, land,
 and mountain biomes.
