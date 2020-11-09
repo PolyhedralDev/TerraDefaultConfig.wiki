@@ -25,6 +25,13 @@ A list of block IDs that this Flora object can spawn on.
 ## replaceable
 A list of block IDs that this Flora object can replace during generation.
 
+## irrigable
+A list of blocks that must be bordering the block the Flora will be planted on for it to grow. This value is optional.
+It defaults to all blocks (allowing the Flora to grow on any spawnable block).    
+
+An example use case is sugarcane, where water would be the only item in this list, meaning sugarcane would only
+be able to grow bordering water.
+
 ## layers
 This option is identical to the [`layers` option of a Block Palette](./Palette-Configuration#layers), just interpreted
 differently. When generating Flora, each layer will be generated, starting with the topmost layer, and going downwards.
