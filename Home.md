@@ -1,3 +1,3 @@
-# Welcome to the Terra Configuration wiki! 
+# The Terra wiki has moved to the main repository!
 
-This wiki will give in-depth explanations of all Terra configurations, as well as a quick start guide for making a generator with Terra.
+[New Wiki](https://github.com/PolyhedralDev/Terra/wiki)
